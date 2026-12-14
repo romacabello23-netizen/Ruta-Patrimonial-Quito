@@ -1,7 +1,11 @@
 # Ruta Patrimonial Quito
 Proyecto académico — Equipo 4, Semillero IA.
 
-**Integrantes:** completar nombres reales antes de entregar.
+**Integrantes:** 
+- Cabello Crespin Paula Romina
+- Peñafiel del Rosario Gabriel Alejandro
+- Ruiz Jara Jenniffer Michelle
+- Viteri Barahona Arturo Alejandro
 
 **Video (máximo 10 minutos):** reemplazar esta línea con el enlace público del video grabado por el equipo.
 
