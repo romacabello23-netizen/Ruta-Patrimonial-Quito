@@ -1,0 +1,9 @@
+langchain>=1,<2
+langchain-google-genai>=4,<5
+langchain-chroma>=1,<2
+chromadb>=1,<2
+osmnx>=2,<3
+networkx>=3,<4
+folium>=0.19,<1
+streamlit>=1.40,<2
+python-dotenv>=1,<2

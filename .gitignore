@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+output/
+chroma_db/
+registro_itinerarios.txt
+
+.vscode/
+.streamlit/secrets.toml
+*.log
