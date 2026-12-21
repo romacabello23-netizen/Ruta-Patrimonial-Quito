@@ -7,7 +7,7 @@ Proyecto académico — Equipo 4, Semillero IA.
 - Ruiz Jara Jenniffer Michelle
 - Viteri Barahona Arturo Alejandro
 
-**Video (máximo 10 minutos):** reemplazar esta línea con el enlace público del video grabado por el equipo.
+**Video (máximo 10 minutos):** https://1drv.ms/f/c/86ff5a1305eeef89/IgBtGWglQSktRLSyicNW9W7PAYqxSM9xgwzFa_KMgHZh_4g?e=hYfkoV
 
 ## Instalación
 Python 3.11 recomendado. Desde la carpeta del repositorio:
